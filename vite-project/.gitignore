@@ -1,0 +1,12 @@
+/node_modules/
+npm-debug.log
+yarn-debug.log
+*.npm
+*.yarn
+.env
+coverage
+*.pid
+.vscode
+*.log
+package-lock.json
+yarn.lock
