@@ -1,5 +1,5 @@
 import React from "react";
-import { useAppContext } from "./context/Appcontext";
+import { useAppContext } from "./context/AppContext";
 import { Routes, Route, useLocation } from "react-router-dom";
 import NavBar from "./components/NavBar";
 import Home from "./pages/Home"; 

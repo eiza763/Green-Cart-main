@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { useAppContext } from "../context/Appcontext";
+import { useAppContext } from "../context/AppContext";
 
 function MyOrders() {
   const [myOrder, setMyOrder] = useState([]);
@@ -96,7 +96,7 @@ function MyOrders() {
 export default MyOrders;
 
 {/*import React, { useEffect, useState } from "react";
-import { useAppContext } from "../context/Appcontext";
+import { useAppContext } from "../context/AppContext";
 
 function MyOrders() {
   const [myOrder, setMyOrder] = useState([]);

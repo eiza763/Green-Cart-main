@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useAppContext } from "../context/Appcontext";
+import { useAppContext } from "../context/AppContext";
 import { useParams, NavLink } from "react-router-dom";
 import ProductCard from "../components/ProductCard";
 import { assets } from "../assets/assets";

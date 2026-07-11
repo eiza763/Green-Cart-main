@@ -1,6 +1,6 @@
 import React from "react";
 import { assets } from "../assets/assets";
-import { AppContext, useAppContext } from "../context/Appcontext";
+import { AppContext, useAppContext } from "../context/AppContext";
 const ProductCard = ({ product }) => {
   const {
     currency,

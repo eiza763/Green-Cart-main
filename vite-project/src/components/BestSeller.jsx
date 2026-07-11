@@ -1,6 +1,6 @@
 import React from "react";
 import ProductCard from "./ProductCard";
-import { useAppContext } from "../context/Appcontext";
+import { useAppContext } from "../context/AppContext";
 
 function BestSeller() {
   const { products } = useAppContext();

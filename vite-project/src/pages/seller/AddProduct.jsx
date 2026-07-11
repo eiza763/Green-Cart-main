@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { assets, categories } from "../../assets/assets";
-import { useAppContext } from "../../context/Appcontext";
+import { useAppContext } from "../../context/AppContext";
 import toast from "react-hot-toast";
 
 function AddProduct() {
