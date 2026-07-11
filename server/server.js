@@ -20,8 +20,8 @@ await connectCloudinary();
 app.post("/stripe", express.raw({ type: "application/json" }), stripeWebhooks);
 
 const allowOrigins = [
+    "http://localhost:5173",
     "http://localhost:5174"
-    
 ]
 app.use(express.json());
 app.use(cookieParser());

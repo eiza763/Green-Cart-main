@@ -4,8 +4,8 @@ import React from "react";
 const Contact = () => {
 
 
-const handleSubmit = () => {
- 
+const handleSubmit = (e) => {
+  e.preventDefault();
   toast.success("Message sent successfully!");
 };
 
